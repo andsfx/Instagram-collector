@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T05:02:25.905Z",
-  "generated_at_wib": "2026-12-12T12:02:25+07:00",
+  "generated_at": "2026-12-13T05:02:51.001Z",
+  "generated_at_wib": "2026-12-13T12:02:51+07:00",
   "version": 2,
   "sources": {
     "stats": "socialblade",
@@ -14,17 +14,17 @@
     "pakuwonmallbekasi"
   ],
   "latest": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "metmalbekasi": {
-      "followers": 107906,
+      "followers": 107995,
       "following": 293,
-      "posts": 18032,
-      "avg_likes": 77.58,
-      "avg_comments": 11.25,
-      "engagement_rate": 0.08,
+      "posts": 18040,
+      "avg_likes": 112.67,
+      "avg_comments": 15.5,
+      "engagement_rate": 0.12,
       "new_followers": null,
       "reach": null,
-      "ff_ratio": 368.28,
+      "ff_ratio": 368.58,
       "verified": false,
       "sources": {
         "stats": "socialblade",
@@ -32,15 +32,15 @@
       }
     },
     "grandmetropolitan": {
-      "followers": 104396,
+      "followers": 104500,
       "following": 283,
-      "posts": 12980,
-      "avg_likes": 95.25,
-      "avg_comments": 6.17,
-      "engagement_rate": 0.1,
+      "posts": 12981,
+      "avg_likes": 167.17,
+      "avg_comments": 15.5,
+      "engagement_rate": 0.17,
       "new_followers": null,
       "reach": null,
-      "ff_ratio": 368.89,
+      "ff_ratio": 369.26,
       "verified": false,
       "sources": {
         "stats": "socialblade",
@@ -51,7 +51,7 @@
       "followers": 84604,
       "following": 2144,
       "posts": 19349,
-      "avg_likes": 25.08,
+      "avg_likes": 27,
       "avg_comments": 0.92,
       "engagement_rate": 0.03,
       "new_followers": null,
@@ -67,9 +67,9 @@
       "followers": 349826,
       "following": 841,
       "posts": 17514,
-      "avg_likes": 324.92,
-      "avg_comments": 33.33,
-      "engagement_rate": 0.1,
+      "avg_likes": 472.33,
+      "avg_comments": 46.92,
+      "engagement_rate": 0.15,
       "new_followers": null,
       "reach": null,
       "ff_ratio": 415.96,
@@ -80,15 +80,15 @@
       }
     },
     "pakuwonmallbekasi": {
-      "followers": 75339,
+      "followers": 75327,
       "following": 246,
-      "posts": 2422,
-      "avg_likes": 74.08,
-      "avg_comments": 2.08,
-      "engagement_rate": 0.1,
+      "posts": 2425,
+      "avg_likes": 81.25,
+      "avg_comments": 3.08,
+      "engagement_rate": 0.11,
       "new_followers": null,
       "reach": null,
-      "ff_ratio": 306.26,
+      "ff_ratio": 306.21,
       "verified": false,
       "sources": {
         "stats": "socialblade",
@@ -16752,8 +16752,8 @@
         "avg_likes": 68.17,
         "avg_comments": 19.58,
         "engagement_rate": 0.08,
-        "new_followers": 0,
-        "reach": 36816,
+        "new_followers": 123,
+        "reach": 41749,
         "anomaly": false
       },
       "grandmetropolitan": {
@@ -16763,8 +16763,8 @@
         "avg_likes": 45.58,
         "avg_comments": 13.5,
         "engagement_rate": 0.06,
-        "new_followers": 0,
-        "reach": 36340,
+        "new_followers": 106,
+        "reach": 41612,
         "anomaly": false
       },
       "metmalcileungsi": {
@@ -16810,8 +16810,8 @@
         "avg_likes": 77.58,
         "avg_comments": 11.25,
         "engagement_rate": 0.08,
-        "new_followers": null,
-        "reach": null,
+        "new_followers": 0,
+        "reach": 31596,
         "anomaly": false
       },
       "grandmetropolitan": {
@@ -16821,8 +16821,8 @@
         "avg_likes": 95.25,
         "avg_comments": 6.17,
         "engagement_rate": 0.1,
-        "new_followers": null,
-        "reach": null,
+        "new_followers": 0,
+        "reach": 33401,
         "anomaly": false
       },
       "metmalcileungsi": {
@@ -16858,41 +16858,99 @@
         "reach": null,
         "anomaly": false
       }
+    },
+    {
+      "date": "2026-12-13",
+      "metmalbekasi": {
+        "followers": 107995,
+        "following": 293,
+        "posts": 18040,
+        "avg_likes": 112.67,
+        "avg_comments": 15.5,
+        "engagement_rate": 0.12,
+        "new_followers": null,
+        "reach": null,
+        "anomaly": false
+      },
+      "grandmetropolitan": {
+        "followers": 104500,
+        "following": 283,
+        "posts": 12981,
+        "avg_likes": 167.17,
+        "avg_comments": 15.5,
+        "engagement_rate": 0.17,
+        "new_followers": null,
+        "reach": null,
+        "anomaly": false
+      },
+      "metmalcileungsi": {
+        "followers": 84604,
+        "following": 2144,
+        "posts": 19349,
+        "avg_likes": 27,
+        "avg_comments": 0.92,
+        "engagement_rate": 0.03,
+        "new_followers": null,
+        "reach": null,
+        "anomaly": false
+      },
+      "summareconmal.bekasi": {
+        "followers": 349826,
+        "following": 841,
+        "posts": 17514,
+        "avg_likes": 472.33,
+        "avg_comments": 46.92,
+        "engagement_rate": 0.15,
+        "new_followers": null,
+        "reach": null,
+        "anomaly": false
+      },
+      "pakuwonmallbekasi": {
+        "followers": 75327,
+        "following": 246,
+        "posts": 2425,
+        "avg_likes": 81.25,
+        "avg_comments": 3.08,
+        "engagement_rate": 0.11,
+        "new_followers": null,
+        "reach": null,
+        "anomaly": false
+      }
     }
   ],
   "growth": {
     "metmalbekasi": {
-      "followers_change_1d": -261,
-      "followers_change_7d": -32,
-      "pct_change_7d": -0.03,
+      "followers_change_1d": 89,
+      "followers_change_7d": 42,
+      "pct_change_7d": 0.04,
       "anomaly_detected": false,
       "notes": []
     },
     "grandmetropolitan": {
-      "followers_change_1d": 72,
-      "followers_change_7d": 626,
-      "pct_change_7d": 0.6,
+      "followers_change_1d": 104,
+      "followers_change_7d": 674,
+      "pct_change_7d": 0.65,
       "anomaly_detected": false,
       "notes": []
     },
     "metmalcileungsi": {
-      "followers_change_1d": 1,
-      "followers_change_7d": 244,
-      "pct_change_7d": 0.29,
+      "followers_change_1d": 0,
+      "followers_change_7d": 182,
+      "pct_change_7d": 0.22,
       "anomaly_detected": false,
       "notes": []
     },
     "summareconmal.bekasi": {
-      "followers_change_1d": 33,
-      "followers_change_7d": 265,
-      "pct_change_7d": 0.08,
+      "followers_change_1d": 0,
+      "followers_change_7d": 190,
+      "pct_change_7d": 0.05,
       "anomaly_detected": false,
       "notes": []
     },
     "pakuwonmallbekasi": {
-      "followers_change_1d": 161,
-      "followers_change_7d": 267,
-      "pct_change_7d": 0.36,
+      "followers_change_1d": -12,
+      "followers_change_7d": 249,
+      "pct_change_7d": 0.33,
       "anomaly_detected": false,
       "notes": []
     }
@@ -16907,12 +16965,12 @@
       {
         "rank": 2,
         "account": "metmalbekasi",
-        "followers": 107906
+        "followers": 107995
       },
       {
         "rank": 3,
         "account": "grandmetropolitan",
-        "followers": 104396
+        "followers": 104500
       },
       {
         "rank": 4,
@@ -16922,29 +16980,29 @@
       {
         "rank": 5,
         "account": "pakuwonmallbekasi",
-        "followers": 75339
+        "followers": 75327
       }
     ],
     "by_engagement_rate": [
       {
         "rank": 1,
         "account": "grandmetropolitan",
-        "engagement_rate": 0.1
+        "engagement_rate": 0.17
       },
       {
         "rank": 2,
         "account": "summareconmal.bekasi",
-        "engagement_rate": 0.1
+        "engagement_rate": 0.15
       },
       {
         "rank": 3,
-        "account": "pakuwonmallbekasi",
-        "engagement_rate": 0.1
+        "account": "metmalbekasi",
+        "engagement_rate": 0.12
       },
       {
         "rank": 4,
-        "account": "metmalbekasi",
-        "engagement_rate": 0.08
+        "account": "pakuwonmallbekasi",
+        "engagement_rate": 0.11
       },
       {
         "rank": 5,
@@ -16956,322 +17014,334 @@
       {
         "rank": 1,
         "account": "summareconmal.bekasi",
-        "avg_likes": 324.92
+        "avg_likes": 472.33
       },
       {
         "rank": 2,
         "account": "grandmetropolitan",
-        "avg_likes": 95.25
+        "avg_likes": 167.17
       },
       {
         "rank": 3,
         "account": "metmalbekasi",
-        "avg_likes": 77.58
+        "avg_likes": 112.67
       },
       {
         "rank": 4,
         "account": "pakuwonmallbekasi",
-        "avg_likes": 74.08
+        "avg_likes": 81.25
       },
       {
         "rank": 5,
         "account": "metmalcileungsi",
-        "avg_likes": 25.08
+        "avg_likes": 27
       }
     ]
   },
   "content_breakdown": {
     "metmalbekasi": {
-      "date": "2026-12-12",
-      "reels": 4,
-      "carousel": 7,
-      "image": 1,
-      "video": 0,
-      "total_posts_analyzed": 12,
-      "avg_likes": 77.58,
-      "avg_comments": 11.25,
-      "engagement_rate": 0.08,
-      "reels_avg_likes": 114.75,
-      "reels_avg_comments": 18,
-      "reels_er": 0.12,
-      "carousel_avg_likes": 52.71,
-      "carousel_avg_comments": 7,
-      "carousel_er": 0.06,
-      "image_avg_likes": 103,
-      "image_avg_comments": 14,
-      "image_er": 0.11,
-      "best_post_url": "https://www.instagram.com/p/DgzlFHxvBQp/",
-      "best_post_type": "reels",
-      "best_post_likes": 290,
-      "best_post_comments": 31
-    },
-    "grandmetropolitan": {
-      "date": "2026-12-12",
-      "reels": 3,
-      "carousel": 9,
-      "image": 0,
-      "video": 0,
-      "total_posts_analyzed": 12,
-      "avg_likes": 95.25,
-      "avg_comments": 6.17,
-      "engagement_rate": 0.1,
-      "reels_avg_likes": 121.33,
-      "reels_avg_comments": 15,
-      "reels_er": 0.13,
-      "carousel_avg_likes": 86.56,
-      "carousel_avg_comments": 3.22,
-      "carousel_er": 0.09,
-      "image_avg_likes": null,
-      "image_avg_comments": null,
-      "image_er": null,
-      "best_post_url": "https://www.instagram.com/p/DgzgreKmW6B/",
-      "best_post_type": "carousel",
-      "best_post_likes": 644,
-      "best_post_comments": 8
-    },
-    "metmalcileungsi": {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "reels": 5,
       "carousel": 6,
       "image": 1,
       "video": 0,
       "total_posts_analyzed": 12,
-      "avg_likes": 25.08,
+      "avg_likes": 112.67,
+      "avg_comments": 15.5,
+      "engagement_rate": 0.12,
+      "reels_avg_likes": 114.8,
+      "reels_avg_comments": 14,
+      "reels_er": 0.12,
+      "carousel_avg_likes": 118.83,
+      "carousel_avg_comments": 18.17,
+      "carousel_er": 0.13,
+      "image_avg_likes": 65,
+      "image_avg_comments": 7,
+      "image_er": 0.07,
+      "best_post_url": "https://www.instagram.com/p/Dg2GGqUxqkC/",
+      "best_post_type": "reels",
+      "best_post_likes": 395,
+      "best_post_comments": 30
+    },
+    "grandmetropolitan": {
+      "date": "2026-12-13",
+      "reels": 3,
+      "carousel": 8,
+      "image": 1,
+      "video": 0,
+      "total_posts_analyzed": 12,
+      "avg_likes": 167.17,
+      "avg_comments": 15.5,
+      "engagement_rate": 0.17,
+      "reels_avg_likes": 296.33,
+      "reels_avg_comments": 34.33,
+      "reels_er": 0.32,
+      "carousel_avg_likes": 131.5,
+      "carousel_avg_comments": 9.5,
+      "carousel_er": 0.13,
+      "image_avg_likes": 65,
+      "image_avg_comments": 7,
+      "image_er": 0.07,
+      "best_post_url": "https://www.instagram.com/p/DgzgreKmW6B/",
+      "best_post_type": "carousel",
+      "best_post_likes": 773,
+      "best_post_comments": 12
+    },
+    "metmalcileungsi": {
+      "date": "2026-12-13",
+      "reels": 5,
+      "carousel": 6,
+      "image": 1,
+      "video": 0,
+      "total_posts_analyzed": 12,
+      "avg_likes": 27,
       "avg_comments": 0.92,
       "engagement_rate": 0.03,
-      "reels_avg_likes": 40,
+      "reels_avg_likes": 42.6,
       "reels_avg_comments": 1.6,
       "reels_er": 0.05,
-      "carousel_avg_likes": 12.67,
+      "carousel_avg_likes": 13.67,
       "carousel_avg_comments": 0.17,
       "carousel_er": 0.02,
-      "image_avg_likes": 25,
+      "image_avg_likes": 29,
       "image_avg_comments": 2,
-      "image_er": 0.03,
+      "image_er": 0.04,
       "best_post_url": "https://www.instagram.com/p/Dgucx_nv1Ow/",
       "best_post_type": "reels",
-      "best_post_likes": 79,
+      "best_post_likes": 83,
       "best_post_comments": 8
     },
     "summareconmal.bekasi": {
-      "date": "2026-12-12",
-      "reels": 3,
-      "carousel": 9,
+      "date": "2026-12-13",
+      "reels": 4,
+      "carousel": 8,
       "image": 0,
       "video": 0,
       "total_posts_analyzed": 12,
-      "avg_likes": 324.92,
-      "avg_comments": 33.33,
-      "engagement_rate": 0.1,
-      "reels_avg_likes": 249.33,
-      "reels_avg_comments": 6,
-      "reels_er": 0.07,
-      "carousel_avg_likes": 350.11,
-      "carousel_avg_comments": 42.44,
-      "carousel_er": 0.11,
+      "avg_likes": 472.33,
+      "avg_comments": 46.92,
+      "engagement_rate": 0.15,
+      "reels_avg_likes": 603.25,
+      "reels_avg_comments": 17.75,
+      "reels_er": 0.18,
+      "carousel_avg_likes": 406.88,
+      "carousel_avg_comments": 61.5,
+      "carousel_er": 0.13,
       "image_avg_likes": null,
       "image_avg_comments": null,
       "image_er": null,
-      "best_post_url": "https://www.instagram.com/p/DgzqPK1GGu7/",
-      "best_post_type": "carousel",
-      "best_post_likes": 619,
-      "best_post_comments": 5
+      "best_post_url": "https://www.instagram.com/p/Dg1ZTy0ynfV/",
+      "best_post_type": "reels",
+      "best_post_likes": 1848,
+      "best_post_comments": 42
     },
     "pakuwonmallbekasi": {
-      "date": "2026-12-12",
-      "reels": 3,
-      "carousel": 7,
+      "date": "2026-12-13",
+      "reels": 5,
+      "carousel": 5,
       "image": 2,
       "video": 0,
       "total_posts_analyzed": 12,
-      "avg_likes": 74.08,
-      "avg_comments": 2.08,
-      "engagement_rate": 0.1,
-      "reels_avg_likes": 199.67,
-      "reels_avg_comments": 3.67,
-      "reels_er": 0.27,
-      "carousel_avg_likes": 24,
-      "carousel_avg_comments": 0.29,
+      "avg_likes": 81.25,
+      "avg_comments": 3.08,
+      "engagement_rate": 0.11,
+      "reels_avg_likes": 142,
+      "reels_avg_comments": 4.2,
+      "reels_er": 0.19,
+      "carousel_avg_likes": 23.8,
+      "carousel_avg_comments": 0.2,
       "carousel_er": 0.03,
-      "image_avg_likes": 61,
-      "image_avg_comments": 6,
-      "image_er": 0.09,
-      "best_post_url": "https://www.instagram.com/p/DgxOtmUxing/",
+      "image_avg_likes": 73,
+      "image_avg_comments": 7.5,
+      "image_er": 0.11,
+      "best_post_url": "https://www.instagram.com/p/Dg2bkrBzIK8/",
       "best_post_type": "reels",
-      "best_post_likes": 525,
-      "best_post_comments": 11
+      "best_post_likes": 294,
+      "best_post_comments": 3
     }
   },
   "post_insights": {
     "metmalbekasi": {
       "posts": [
         {
-          "shortcode": "DgzsS7DErI4",
-          "url": "https://www.instagram.com/p/DgzsS7DErI4/",
-          "type": "carousel",
-          "likes": 10,
-          "comments": 0,
-          "published_at": "2026-12-11T12:07:38.000Z",
-          "caption_snippet": "Akhir tahun jadi momen yang pas untuk upgrade gaya dan kenyamanan langkahmu bersama MyFeet...",
-          "interactions": 10,
-          "post_er": 0.0093,
-          "performance_label": "underperform"
-        },
-        {
           "shortcode": "Dg1Vdh9kufX",
           "url": "https://www.instagram.com/p/Dg1Vdh9kufX/",
           "type": "carousel",
-          "likes": 46,
-          "comments": 21,
+          "likes": 178,
+          "comments": 61,
           "published_at": "2026-12-12T03:26:35.000Z",
           "caption_snippet": "BIG BAG FOR LUCKY RUNNERS! 🎒🎉 Siapa yang siap berlari dan membawa pulang kejutan spesial...",
-          "interactions": 67,
-          "post_er": 0.0621,
-          "performance_label": "normal"
-        },
-        {
-          "shortcode": "DgzSdX5EsaL",
-          "url": "https://www.instagram.com/p/DgzSdX5EsaL/",
-          "type": "carousel",
-          "likes": 4,
-          "comments": 1,
-          "published_at": "2026-12-11T08:21:52.000Z",
-          "caption_snippet": "1, 2, 3… More gifts, bigger savings! 🎅🛍️ Unlock up to 40% OFF this holiday season with H...",
-          "interactions": 5,
-          "post_er": 0.0046,
-          "performance_label": "underperform"
-        },
-        {
-          "shortcode": "Dg0Dm81kuwP",
-          "url": "https://www.instagram.com/p/Dg0Dm81kuwP/",
-          "type": "carousel",
-          "likes": 66,
-          "comments": 1,
-          "published_at": "2026-12-11T15:31:21.000Z",
-          "caption_snippet": "Keseruan Coswalk Competition Gatsu Poozu by @upoint.id di NUON FEST 2026 semakin lengkap d...",
-          "interactions": 67,
-          "post_er": 0.0621,
-          "performance_label": "normal"
-        },
-        {
-          "shortcode": "DgznWhzkp6C",
-          "url": "https://www.instagram.com/p/DgznWhzkp6C/",
-          "type": "carousel",
-          "likes": 147,
-          "comments": 18,
-          "published_at": "2026-12-11T11:24:26.000Z",
-          "caption_snippet": "Christmas vibes are here at Metropolitan Mall Bekasi! 🎄✨❤️ Saatnya abadikan momen manis b...",
-          "interactions": 165,
-          "post_er": 0.1529,
+          "interactions": 239,
+          "post_er": 0.2213,
           "performance_label": "viral"
-        },
-        {
-          "shortcode": "DgzkhoCEzxh",
-          "url": "https://www.instagram.com/p/DgzkhoCEzxh/",
-          "type": "carousel",
-          "likes": 76,
-          "comments": 8,
-          "published_at": "2026-12-11T10:59:44.000Z",
-          "caption_snippet": "🎤 ONE VOICE, ONE BIG DREAM! ✨ Kenalan yuk dengan para peserta MetMall Talent Hunt by Lang...",
-          "interactions": 84,
-          "post_er": 0.0778,
-          "performance_label": "normal"
         },
         {
           "shortcode": "Dg1U4JBErc3",
           "url": "https://www.instagram.com/p/Dg1U4JBErc3/",
           "type": "carousel",
-          "likes": 20,
-          "comments": 0,
+          "likes": 65,
+          "comments": 3,
           "published_at": "2026-12-12T03:21:29.000Z",
           "caption_snippet": "🏃‍♂️ READY, RUNNERS? IT’S RACE PACK COLLECTION TIME! 🔥 Persiapan menuju Bekasi Metland R...",
-          "interactions": 20,
-          "post_er": 0.0185,
-          "performance_label": "underperform"
-        },
-        {
-          "shortcode": "Dgzj0eKSOKK",
-          "url": "https://www.instagram.com/p/Dgzj0eKSOKK/",
-          "type": "reels",
-          "likes": 99,
-          "comments": 15,
-          "published_at": "2026-12-11T10:54:30.000Z",
-          "caption_snippet": "🎶 WEEKEND MAKIN SERU BARENG ELEMENT! 🤘🔥 Siapkan diri kamu untuk menikmati penampilan sp...",
-          "interactions": 114,
-          "post_er": 0.1056,
-          "performance_label": "viral"
-        },
-        {
-          "shortcode": "DgzP96GyItd",
-          "url": "https://www.instagram.com/p/DgzP96GyItd/",
-          "type": "reels",
-          "likes": 27,
-          "comments": 21,
-          "published_at": "2026-12-11T08:00:50.000Z",
-          "caption_snippet": "🎉 SERBU PROMO 12.12 DI INFORMA! 🎉 Saatnya wujudkan hunian impian dengan harga spesial! \ud83c...",
-          "interactions": 48,
-          "post_er": 0.0445,
+          "interactions": 68,
+          "post_er": 0.063,
           "performance_label": "normal"
         },
         {
-          "shortcode": "DgzonPIzdtL",
-          "url": "https://www.instagram.com/p/DgzonPIzdtL/",
+          "shortcode": "Dg2MDpdkt0g",
+          "url": "https://www.instagram.com/p/Dg2MDpdkt0g/",
+          "type": "carousel",
+          "likes": 6,
+          "comments": 0,
+          "published_at": "2026-12-12T11:23:39.000Z",
+          "caption_snippet": "Saatnya upgrade koleksi outfit favoritmu dengan penawaran spesial dari HAMMER! Nikmati keu...",
+          "interactions": 6,
+          "post_er": 0.0056,
+          "performance_label": "normal"
+        },
+        {
+          "shortcode": "Dg2dHhuMM6L",
+          "url": "https://www.instagram.com/p/Dg2dHhuMM6L/",
           "type": "image",
-          "likes": 103,
-          "comments": 14,
-          "published_at": "2026-12-11T11:38:16.000Z",
-          "caption_snippet": "🎸 BRING YOUR BAND, OWN THE STAGE! 🔥 Saatnya kenalan dengan deretan band peserta MetMall...",
-          "interactions": 117,
-          "post_er": 0.1084,
+          "likes": 65,
+          "comments": 7,
+          "published_at": "2026-12-12T13:53:27.000Z",
+          "caption_snippet": "Please Welcome Our Official Sponsor for 7K Vertical Fun Run 🙌🏻 Thank you for supporting...",
+          "interactions": 72,
+          "post_er": 0.0667,
+          "performance_label": "normal"
+        },
+        {
+          "shortcode": "Dg2NkzTkvFR",
+          "url": "https://www.instagram.com/p/Dg2NkzTkvFR/",
+          "type": "carousel",
+          "likes": 9,
+          "comments": 0,
+          "published_at": "2026-12-12T11:36:55.000Z",
+          "caption_snippet": "Bikin Natal tahun ini makin berkesan, yuk! 🎄❤️ Hadirkan suasana hangat dan penuh keceriaa...",
+          "interactions": 9,
+          "post_er": 0.0083,
+          "performance_label": "normal"
+        },
+        {
+          "shortcode": "Dg2Hii0y3Bx",
+          "url": "https://www.instagram.com/p/Dg2Hii0y3Bx/",
+          "type": "reels",
+          "likes": -1,
+          "comments": 0,
+          "published_at": "2026-12-12T10:46:54.000Z",
+          "caption_snippet": "Tapi kira-kira dia tadi ngomong apa ya? 👀 Coba tebak di kolom komentar! 🎁 Buat kamu yang...",
+          "interactions": -1,
+          "post_er": -0.0009,
+          "performance_label": "underperform"
+        },
+        {
+          "shortcode": "Dg2bH-8BScO",
+          "url": "https://www.instagram.com/p/Dg2bH-8BScO/",
+          "type": "reels",
+          "likes": -1,
+          "comments": 3,
+          "published_at": "2026-12-12T13:40:35.000Z",
+          "caption_snippet": "Bekasi, waktunya hunting promo akhir tahun! 🛍️✨ Yuk explore HOLIDAY GLOW MARKET! Ada prom...",
+          "interactions": 2,
+          "post_er": 0.0019,
+          "performance_label": "underperform"
+        },
+        {
+          "shortcode": "Dg2GGqUxqkC",
+          "url": "https://www.instagram.com/p/Dg2GGqUxqkC/",
+          "type": "reels",
+          "likes": 395,
+          "comments": 30,
+          "published_at": "2026-12-12T10:35:50.000Z",
+          "caption_snippet": "Sampe ketemu buat lari di Mall besok di Bekasi 😍 seru2an 7 km dari @metmalbekasi terus fi...",
+          "interactions": 425,
+          "post_er": 0.3935,
           "performance_label": "viral"
+        },
+        {
+          "shortcode": "Dg3SYgPEzoS",
+          "url": "https://www.instagram.com/p/Dg3SYgPEzoS/",
+          "type": "carousel",
+          "likes": 384,
+          "comments": 39,
+          "published_at": "2026-12-12T21:38:10.000Z",
+          "caption_snippet": "DARI MASA KE MASA: 33 TAHUN METROPOLITAN MALL BEKASI Sebuah tempat berjuta cerita. Ada mak...",
+          "interactions": 423,
+          "post_er": 0.3917,
+          "performance_label": "viral"
+        },
+        {
+          "shortcode": "Dg1uXiPEtDH",
+          "url": "https://www.instagram.com/p/Dg1uXiPEtDH/",
+          "type": "carousel",
+          "likes": 71,
+          "comments": 6,
+          "published_at": "2026-12-12T07:04:13.000Z",
+          "caption_snippet": "Beragam warna musik akan hadir di panggung NUON FEST 2026! Para musisi lokal akan menunjuk...",
+          "interactions": 77,
+          "post_er": 0.0713,
+          "performance_label": "normal"
+        },
+        {
+          "shortcode": "Dg1gxM_SjqN",
+          "url": "https://www.instagram.com/p/Dg1gxM_SjqN/",
+          "type": "reels",
+          "likes": -1,
+          "comments": 0,
+          "published_at": "2026-12-12T05:32:48.000Z",
+          "caption_snippet": "ga perlu keliling ke mana-mana, semua brand favoritmu bisa kamu temukan di sini! Mulai dar...",
+          "interactions": -1,
+          "post_er": -0.0009,
+          "performance_label": "underperform"
         },
         {
           "shortcode": "Dg1XzPCy-Ao",
           "url": "https://www.instagram.com/p/Dg1XzPCy-Ao/",
           "type": "reels",
-          "likes": 43,
-          "comments": 5,
+          "likes": 182,
+          "comments": 37,
           "published_at": "2026-12-12T03:47:45.000Z",
           "caption_snippet": "Usia 61 tahun bukan penghalang untuk terus melangkah dan tetap aktif! 💪🏃‍♂️ Semangat pel...",
-          "interactions": 48,
-          "post_er": 0.0445,
-          "performance_label": "normal"
-        },
-        {
-          "shortcode": "DgzlFHxvBQp",
-          "url": "https://www.instagram.com/p/DgzlFHxvBQp/",
-          "type": "reels",
-          "likes": 290,
-          "comments": 31,
-          "published_at": "2026-12-11T11:30:29.000Z",
-          "caption_snippet": "🏃‍♂️ READY, RUNNERS? IT’S RACE PACK COLLECTION TIME! 🔥 Persiapan menuju Bekasi Metland R...",
-          "interactions": 321,
-          "post_er": 0.2975,
+          "interactions": 219,
+          "post_er": 0.2028,
           "performance_label": "viral"
         }
       ],
-      "average_likes": 77.58,
-      "average_comments": 11.25,
-      "average_post_er": 0.0823,
+      "average_likes": 112.67,
+      "average_comments": 15.5,
+      "average_post_er": 0.1187,
       "dominant_type": "carousel",
       "top_hashtags": [
         "#metropolitanmallbekasi",
-        "#mallofbekasi",
-        "#metmalltalenthunt"
+        "#holidayglowmarket",
+        "#primakaryaindo"
       ],
       "campaign_terms": [
-        "promo",
-        "diskon",
-        "natal",
         "event",
-        "anniversary",
-        "belanja"
+        "diskon",
+        "cashback",
+        "belanja",
+        "natal",
+        "promo"
       ],
       "viral_posts": 4,
       "underperform_posts": 3
     },
     "grandmetropolitan": {
       "posts": [
+        {
+          "shortcode": "Dg1aMcCGDaU",
+          "url": "https://www.instagram.com/p/Dg1aMcCGDaU/",
+          "type": "carousel",
+          "likes": 19,
+          "comments": 0,
+          "published_at": "2026-12-12T04:07:57.000Z",
+          "caption_snippet": "Malam makin larut, craving Siew Mai makin menjadi! 🤤✨ Nikmati promo BUY 1 GET 1 SIEW MAI...",
+          "interactions": 19,
+          "post_er": 0.0182,
+          "performance_label": "normal"
+        },
         {
           "shortcode": "Dg1ZVW0mHzc",
           "url": "https://www.instagram.com/p/Dg1ZVW0mHzc/",
@@ -17285,157 +17355,144 @@
           "performance_label": "underperform"
         },
         {
-          "shortcode": "Dg1Zz_SGEaL",
-          "url": "https://www.instagram.com/p/Dg1Zz_SGEaL/",
-          "type": "carousel",
-          "likes": 1,
-          "comments": 0,
-          "published_at": "2026-12-12T04:04:36.000Z",
-          "caption_snippet": "Di Sekolah Musik Yamaha, kamu bisa belajar : * Mengenal bagian dan teknik dasar saxophone...",
-          "interactions": 1,
-          "post_er": 0.001,
-          "performance_label": "underperform"
-        },
-        {
-          "shortcode": "Dg1U4JBErc3",
-          "url": "https://www.instagram.com/p/Dg1U4JBErc3/",
-          "type": "carousel",
-          "likes": 20,
-          "comments": 0,
-          "published_at": "2026-12-12T03:21:29.000Z",
-          "caption_snippet": "🏃‍♂️ READY, RUNNERS? IT’S RACE PACK COLLECTION TIME! 🔥 Persiapan menuju Bekasi Metland R...",
-          "interactions": 20,
-          "post_er": 0.0192,
-          "performance_label": "normal"
-        },
-        {
-          "shortcode": "Dg1aMcCGDaU",
-          "url": "https://www.instagram.com/p/Dg1aMcCGDaU/",
-          "type": "carousel",
-          "likes": 3,
-          "comments": 0,
-          "published_at": "2026-12-12T04:07:57.000Z",
-          "caption_snippet": "Malam makin larut, craving Siew Mai makin menjadi! 🤤✨ Nikmati promo BUY 1 GET 1 SIEW MAI...",
-          "interactions": 3,
-          "post_er": 0.0029,
-          "performance_label": "normal"
-        },
-        {
           "shortcode": "Dg1Vdh9kufX",
           "url": "https://www.instagram.com/p/Dg1Vdh9kufX/",
           "type": "carousel",
-          "likes": 46,
-          "comments": 21,
+          "likes": 178,
+          "comments": 61,
           "published_at": "2026-12-12T03:26:35.000Z",
           "caption_snippet": "BIG BAG FOR LUCKY RUNNERS! 🎒🎉 Siapa yang siap berlari dan membawa pulang kejutan spesial...",
-          "interactions": 67,
-          "post_er": 0.0642,
+          "interactions": 239,
+          "post_er": 0.2287,
           "performance_label": "viral"
         },
         {
-          "shortcode": "DgzlFHxvBQp",
-          "url": "https://www.instagram.com/p/DgzlFHxvBQp/",
-          "type": "reels",
-          "likes": 290,
-          "comments": 31,
-          "published_at": "2026-12-11T11:30:29.000Z",
-          "caption_snippet": "🏃‍♂️ READY, RUNNERS? IT’S RACE PACK COLLECTION TIME! 🔥 Persiapan menuju Bekasi Metland R...",
-          "interactions": 321,
-          "post_er": 0.3075,
-          "performance_label": "viral"
-        },
-        {
-          "shortcode": "Dg1XzPCy-Ao",
-          "url": "https://www.instagram.com/p/Dg1XzPCy-Ao/",
-          "type": "reels",
-          "likes": 43,
-          "comments": 5,
-          "published_at": "2026-12-12T03:47:45.000Z",
-          "caption_snippet": "Usia 61 tahun bukan penghalang untuk terus melangkah dan tetap aktif! 💪🏃‍♂️ Semangat pel...",
-          "interactions": 48,
-          "post_er": 0.046,
+          "shortcode": "Dg2dHhuMM6L",
+          "url": "https://www.instagram.com/p/Dg2dHhuMM6L/",
+          "type": "image",
+          "likes": 65,
+          "comments": 7,
+          "published_at": "2026-12-12T13:53:27.000Z",
+          "caption_snippet": "Please Welcome Our Official Sponsor for 7K Vertical Fun Run 🙌🏻 Thank you for supporting...",
+          "interactions": 72,
+          "post_er": 0.0689,
           "performance_label": "normal"
         },
         {
           "shortcode": "Dg1Zr8HmDhC",
           "url": "https://www.instagram.com/p/Dg1Zr8HmDhC/",
           "type": "carousel",
-          "likes": 3,
+          "likes": 5,
           "comments": 0,
           "published_at": "2026-12-12T04:03:30.000Z",
           "caption_snippet": "It’s a MANGO AFFAIR, Thai Street style! 🥭💛 Sweet-savoury, fresh, and full of Thai-inspir...",
-          "interactions": 3,
-          "post_er": 0.0029,
-          "performance_label": "normal"
+          "interactions": 5,
+          "post_er": 0.0048,
+          "performance_label": "underperform"
+        },
+        {
+          "shortcode": "Dg1Zz_SGEaL",
+          "url": "https://www.instagram.com/p/Dg1Zz_SGEaL/",
+          "type": "carousel",
+          "likes": 4,
+          "comments": 0,
+          "published_at": "2026-12-12T04:04:36.000Z",
+          "caption_snippet": "Di Sekolah Musik Yamaha, kamu bisa belajar : * Mengenal bagian dan teknik dasar saxophone...",
+          "interactions": 4,
+          "post_er": 0.0038,
+          "performance_label": "underperform"
         },
         {
           "shortcode": "DgzgreKmW6B",
           "url": "https://www.instagram.com/p/DgzgreKmW6B/",
           "type": "carousel",
-          "likes": 644,
-          "comments": 8,
+          "likes": 773,
+          "comments": 12,
           "published_at": "2026-12-11T10:26:08.000Z",
           "caption_snippet": "WARGA BEKASI & SEKITAR, UDAH SIAP SERU-SERUAN BARENG?? Asoyyy Festival 2026 Vol. 1 hadir b...",
-          "interactions": 652,
-          "post_er": 0.6245,
+          "interactions": 785,
+          "post_er": 0.7512,
           "performance_label": "viral"
         },
         {
           "shortcode": "Dg1ZLxHGCfP",
           "url": "https://www.instagram.com/p/Dg1ZLxHGCfP/",
           "type": "carousel",
-          "likes": 2,
+          "likes": 7,
           "comments": 0,
           "published_at": "2026-12-12T03:59:07.000Z",
           "caption_snippet": "🎅 HO-HO- HOLIDAY EVERYDAY, FUN EVERYDAY! 🎄✨ Siapa yang sudah siap seru-seruan di Funworl...",
-          "interactions": 2,
-          "post_er": 0.0019,
-          "performance_label": "underperform"
-        },
-        {
-          "shortcode": "DgzWq9RtyUg",
-          "url": "https://www.instagram.com/p/DgzWq9RtyUg/",
-          "type": "reels",
-          "likes": 31,
-          "comments": 9,
-          "published_at": "2026-12-11T09:02:33.000Z",
-          "caption_snippet": "T.G.I.Flash salee!! by @metlandcard!! perut kenyang, dompet senang!!",
-          "interactions": 40,
-          "post_er": 0.0383,
+          "interactions": 7,
+          "post_er": 0.0067,
           "performance_label": "normal"
         },
         {
-          "shortcode": "DgzZY6OGB5X",
-          "url": "https://www.instagram.com/p/DgzZY6OGB5X/",
-          "type": "carousel",
-          "likes": 59,
-          "comments": 0,
-          "published_at": "2026-12-11T09:22:26.000Z",
-          "caption_snippet": "Kriuknya emang beda, sekali suap auto bikin nagih! 🤤✨ Mampir ke Tahu GO! di Grand Metropo...",
-          "interactions": 59,
-          "post_er": 0.0565,
+          "shortcode": "Dg1XzPCy-Ao",
+          "url": "https://www.instagram.com/p/Dg1XzPCy-Ao/",
+          "type": "reels",
+          "likes": 182,
+          "comments": 37,
+          "published_at": "2026-12-12T03:47:45.000Z",
+          "caption_snippet": "Usia 61 tahun bukan penghalang untuk terus melangkah dan tetap aktif! 💪🏃‍♂️ Semangat pel...",
+          "interactions": 219,
+          "post_er": 0.2096,
+          "performance_label": "normal"
+        },
+        {
+          "shortcode": "DgzlFHxvBQp",
+          "url": "https://www.instagram.com/p/DgzlFHxvBQp/",
+          "type": "reels",
+          "likes": 312,
+          "comments": 36,
+          "published_at": "2026-12-11T11:30:29.000Z",
+          "caption_snippet": "🏃‍♂️ READY, RUNNERS? IT’S RACE PACK COLLECTION TIME! 🔥 Persiapan menuju Bekasi Metland R...",
+          "interactions": 348,
+          "post_er": 0.333,
           "performance_label": "viral"
+        },
+        {
+          "shortcode": "Dg2GGqUxqkC",
+          "url": "https://www.instagram.com/p/Dg2GGqUxqkC/",
+          "type": "reels",
+          "likes": 395,
+          "comments": 30,
+          "published_at": "2026-12-12T10:35:50.000Z",
+          "caption_snippet": "Sampe ketemu buat lari di Mall besok di Bekasi 😍 seru2an 7 km dari @metmalbekasi terus fi...",
+          "interactions": 425,
+          "post_er": 0.4067,
+          "performance_label": "viral"
+        },
+        {
+          "shortcode": "Dg1U4JBErc3",
+          "url": "https://www.instagram.com/p/Dg1U4JBErc3/",
+          "type": "carousel",
+          "likes": 65,
+          "comments": 3,
+          "published_at": "2026-12-12T03:21:29.000Z",
+          "caption_snippet": "🏃‍♂️ READY, RUNNERS? IT’S RACE PACK COLLECTION TIME! 🔥 Persiapan menuju Bekasi Metland R...",
+          "interactions": 68,
+          "post_er": 0.0651,
+          "performance_label": "normal"
         }
       ],
-      "average_likes": 95.25,
-      "average_comments": 6.17,
-      "average_post_er": 0.0972,
+      "average_likes": 167.17,
+      "average_comments": 15.5,
+      "average_post_er": 0.1748,
       "dominant_type": "carousel",
       "top_hashtags": [
         "#andrewshoes",
         "#christmassale",
-        "#bekasimetlandrunforfun"
+        "#grandmetropolitan"
       ],
       "campaign_terms": [
+        "promo",
         "sale",
         "buy 1 get 1",
-        "special offer",
-        "event",
-        "promo",
         "late night sale",
+        "special offer",
         "free",
         "festival",
-        "flash sale"
+        "event"
       ],
       "viral_posts": 4,
       "underperform_posts": 3
@@ -17443,15 +17500,63 @@
     "metmalcileungsi": {
       "posts": [
         {
+          "shortcode": "Dg0D3qulL-4",
+          "url": "https://www.instagram.com/p/Dg0D3qulL-4/",
+          "type": "carousel",
+          "likes": 6,
+          "comments": 0,
+          "published_at": "2026-12-11T15:33:38.000Z",
+          "caption_snippet": "Your Style, Your Best Deal! ‼️ It’s time to grab your favorites and get even more with BUY...",
+          "interactions": 6,
+          "post_er": 0.0071,
+          "performance_label": "underperform"
+        },
+        {
           "shortcode": "Dgz_rVYlA7U",
           "url": "https://www.instagram.com/p/Dgz_rVYlA7U/",
           "type": "carousel",
-          "likes": 11,
+          "likes": 12,
           "comments": 0,
           "published_at": "2026-12-11T14:57:00.000Z",
           "caption_snippet": "“Saatnya upgrade koleksi outfit favoritmu dengan penawaran spesial dari HAMMER! Nikmati ke...",
-          "interactions": 11,
-          "post_er": 0.013,
+          "interactions": 12,
+          "post_er": 0.0142,
+          "performance_label": "normal"
+        },
+        {
+          "shortcode": "Dgz1khLFDGI",
+          "url": "https://www.instagram.com/p/Dgz1khLFDGI/",
+          "type": "carousel",
+          "likes": 10,
+          "comments": 0,
+          "published_at": "2026-12-11T13:28:41.000Z",
+          "caption_snippet": "🎄 12.12 CHRISTMAS FLASH SALE IS HERE! 🔥 Your fitness journey starts with an unbeatable d...",
+          "interactions": 10,
+          "post_er": 0.0118,
+          "performance_label": "normal"
+        },
+        {
+          "shortcode": "Dg0BiDPFFRO",
+          "url": "https://www.instagram.com/p/Dg0BiDPFFRO/",
+          "type": "carousel",
+          "likes": 7,
+          "comments": 0,
+          "published_at": "2026-12-11T15:13:12.000Z",
+          "caption_snippet": "Hai pelanggan setia CARDINAL. Promo menarik hadir kembali dengan promo Beli 1 diskon 30% b...",
+          "interactions": 7,
+          "post_er": 0.0083,
+          "performance_label": "underperform"
+        },
+        {
+          "shortcode": "DgwisJsFLvN",
+          "url": "https://www.instagram.com/p/DgwisJsFLvN/",
+          "type": "carousel",
+          "likes": 28,
+          "comments": 0,
+          "published_at": "2026-12-10T06:45:59.000Z",
+          "caption_snippet": "🎄 CHRISTMAS SEASON JUST GOT MORE JOYFUL 🎄 Akhir tahun makin spesial dengan kejutan belan...",
+          "interactions": 28,
+          "post_er": 0.0331,
           "performance_label": "normal"
         },
         {
@@ -17467,112 +17572,16 @@
           "performance_label": "normal"
         },
         {
-          "shortcode": "DgwisJsFLvN",
-          "url": "https://www.instagram.com/p/DgwisJsFLvN/",
-          "type": "carousel",
-          "likes": 28,
-          "comments": 0,
-          "published_at": "2026-12-10T06:45:59.000Z",
-          "caption_snippet": "🎄 CHRISTMAS SEASON JUST GOT MORE JOYFUL 🎄 Akhir tahun makin spesial dengan kejutan belan...",
-          "interactions": 28,
-          "post_er": 0.0331,
-          "performance_label": "viral"
-        },
-        {
-          "shortcode": "Dg0D3qulL-4",
-          "url": "https://www.instagram.com/p/Dg0D3qulL-4/",
-          "type": "carousel",
-          "likes": 3,
-          "comments": 0,
-          "published_at": "2026-12-11T15:33:38.000Z",
-          "caption_snippet": "Your Style, Your Best Deal! ‼️ It’s time to grab your favorites and get even more with BUY...",
-          "interactions": 3,
-          "post_er": 0.0035,
-          "performance_label": "underperform"
-        },
-        {
-          "shortcode": "DgwC6NzT_zW",
-          "url": "https://www.instagram.com/p/DgwC6NzT_zW/",
-          "type": "reels",
-          "likes": 46,
-          "comments": 0,
-          "published_at": "2026-12-10T02:10:18.000Z",
-          "caption_snippet": "Selma kini hadir di Lantai Basement Metropolitan Mall Cileungsi, MMC Lovers! 🛋️✨ Mulai da...",
-          "interactions": 46,
-          "post_er": 0.0544,
-          "performance_label": "viral"
-        },
-        {
-          "shortcode": "DgwTseSTsq7",
-          "url": "https://www.instagram.com/p/DgwTseSTsq7/",
-          "type": "reels",
-          "likes": 9,
-          "comments": 0,
-          "published_at": "2026-12-10T04:35:22.000Z",
-          "caption_snippet": "Outfit Lebaran 2027 sudah siap?👀✨ Yuk, tampil kompak bareng keluarga dengan Sanika Collec...",
-          "interactions": 9,
-          "post_er": 0.0106,
-          "performance_label": "normal"
-        },
-        {
-          "shortcode": "Dgucx_nv1Ow",
-          "url": "https://www.instagram.com/p/Dgucx_nv1Ow/",
-          "type": "reels",
-          "likes": 79,
-          "comments": 8,
-          "published_at": "2026-12-09T11:17:55.000Z",
-          "caption_snippet": "Akhirnya, @selma.indonesia hadir di Metmall Cileungsi! Belanja Solusi Hemat Isi Rumah jadi...",
-          "interactions": 87,
-          "post_er": 0.1028,
-          "performance_label": "viral"
-        },
-        {
-          "shortcode": "Dg0BiDPFFRO",
-          "url": "https://www.instagram.com/p/Dg0BiDPFFRO/",
-          "type": "carousel",
-          "likes": 5,
-          "comments": 0,
-          "published_at": "2026-12-11T15:13:12.000Z",
-          "caption_snippet": "Hai pelanggan setia CARDINAL. Promo menarik hadir kembali dengan promo Beli 1 diskon 30% b...",
-          "interactions": 5,
-          "post_er": 0.0059,
-          "performance_label": "underperform"
-        },
-        {
-          "shortcode": "DgxHrw_zsN_",
-          "url": "https://www.instagram.com/p/DgxHrw_zsN_/",
-          "type": "reels",
-          "likes": 63,
-          "comments": 0,
-          "published_at": "2026-12-10T12:09:49.000Z",
-          "caption_snippet": "Penuh warna dan seru banget antusiasme para peserta di Clay Competition Tingkat Kecamatan...",
-          "interactions": 63,
-          "post_er": 0.0745,
-          "performance_label": "viral"
-        },
-        {
-          "shortcode": "Dgz1khLFDGI",
-          "url": "https://www.instagram.com/p/Dgz1khLFDGI/",
-          "type": "carousel",
-          "likes": 10,
-          "comments": 0,
-          "published_at": "2026-12-11T13:28:41.000Z",
-          "caption_snippet": "🎄 12.12 CHRISTMAS FLASH SALE IS HERE! 🔥 Your fitness journey starts with an unbeatable d...",
-          "interactions": 10,
-          "post_er": 0.0118,
-          "performance_label": "normal"
-        },
-        {
           "shortcode": "Dgyt2rBSF8o",
           "url": "https://www.instagram.com/p/Dgyt2rBSF8o/",
           "type": "image",
-          "likes": 25,
+          "likes": 29,
           "comments": 2,
           "published_at": "2026-12-11T03:02:22.000Z",
           "caption_snippet": "Waktunya kumpul dan nyalain vibe bareng! 🎉✨ Buat kamu dan komunitasmu di bidang hobbies,...",
-          "interactions": 27,
-          "post_er": 0.0319,
-          "performance_label": "normal"
+          "interactions": 31,
+          "post_er": 0.0366,
+          "performance_label": "viral"
         },
         {
           "shortcode": "Dgz0Ef5z5qp",
@@ -17585,35 +17594,83 @@
           "interactions": 3,
           "post_er": 0.0035,
           "performance_label": "underperform"
+        },
+        {
+          "shortcode": "DgxHrw_zsN_",
+          "url": "https://www.instagram.com/p/DgxHrw_zsN_/",
+          "type": "reels",
+          "likes": 69,
+          "comments": 0,
+          "published_at": "2026-12-10T12:09:49.000Z",
+          "caption_snippet": "Penuh warna dan seru banget antusiasme para peserta di Clay Competition Tingkat Kecamatan...",
+          "interactions": 69,
+          "post_er": 0.0816,
+          "performance_label": "viral"
+        },
+        {
+          "shortcode": "DgwC6NzT_zW",
+          "url": "https://www.instagram.com/p/DgwC6NzT_zW/",
+          "type": "reels",
+          "likes": 48,
+          "comments": 0,
+          "published_at": "2026-12-10T02:10:18.000Z",
+          "caption_snippet": "Selma kini hadir di Lantai Basement Metropolitan Mall Cileungsi, MMC Lovers! 🛋️✨ Mulai da...",
+          "interactions": 48,
+          "post_er": 0.0567,
+          "performance_label": "viral"
+        },
+        {
+          "shortcode": "DgwTseSTsq7",
+          "url": "https://www.instagram.com/p/DgwTseSTsq7/",
+          "type": "reels",
+          "likes": 10,
+          "comments": 0,
+          "published_at": "2026-12-10T04:35:22.000Z",
+          "caption_snippet": "Outfit Lebaran 2027 sudah siap?👀✨ Yuk, tampil kompak bareng keluarga dengan Sanika Collec...",
+          "interactions": 10,
+          "post_er": 0.0118,
+          "performance_label": "normal"
+        },
+        {
+          "shortcode": "Dgucx_nv1Ow",
+          "url": "https://www.instagram.com/p/Dgucx_nv1Ow/",
+          "type": "reels",
+          "likes": 83,
+          "comments": 8,
+          "published_at": "2026-12-09T11:17:55.000Z",
+          "caption_snippet": "Akhirnya, @selma.indonesia hadir di Metmall Cileungsi! Belanja Solusi Hemat Isi Rumah jadi...",
+          "interactions": 91,
+          "post_er": 0.1076,
+          "performance_label": "viral"
         }
       ],
-      "average_likes": 25.08,
+      "average_likes": 27,
       "average_comments": 0.92,
-      "average_post_er": 0.0307,
+      "average_post_er": 0.033,
       "dominant_type": "carousel",
       "top_hashtags": [
-        "#cileungsi",
         "#1212sale",
-        "#ecipromo"
+        "#cileungsi",
+        "#redfitness"
       ],
       "campaign_terms": [
         "diskon",
         "cashback",
         "belanja",
-        "promo",
-        "buy 1 get 1",
-        "free",
-        "opening",
-        "hemat",
-        "voucher",
-        "lebaran",
-        "reward",
-        "promo menarik",
-        "event",
-        "anniversary",
         "sale",
         "flash sale",
-        "is here"
+        "free",
+        "is here",
+        "promo",
+        "promo menarik",
+        "hemat",
+        "voucher",
+        "buy 1 get 1",
+        "opening",
+        "event",
+        "anniversary",
+        "lebaran",
+        "reward"
       ],
       "viral_posts": 4,
       "underperform_posts": 3
@@ -17621,153 +17678,153 @@
     "summareconmal.bekasi": {
       "posts": [
         {
-          "shortcode": "DgyyiQPGLj-",
-          "url": "https://www.instagram.com/p/DgyyiQPGLj-/",
+          "shortcode": "Dg2Dn5HmNOD",
+          "url": "https://www.instagram.com/p/Dg2Dn5HmNOD/",
           "type": "carousel",
-          "likes": 23,
-          "comments": 0,
-          "published_at": "2026-12-11T03:42:55.000Z",
-          "caption_snippet": "MAKE EVERY SHOPPING MOMENT MORE REWARDING! ✨🛍️ There’s something extra for your shopping...",
-          "interactions": 23,
-          "post_er": 0.0066,
-          "performance_label": "underperform"
-        },
-        {
-          "shortcode": "DgzkWfVGGJG",
-          "url": "https://www.instagram.com/p/DgzkWfVGGJG/",
-          "type": "carousel",
-          "likes": 137,
-          "comments": 0,
-          "published_at": "2026-12-11T10:58:13.000Z",
-          "caption_snippet": "‼️WEEKEND SHOPPING GUIDE AT SUMMARECON MALL BEKASI‼️ Enjoy weekend deals with discounts up...",
-          "interactions": 137,
-          "post_er": 0.0392,
-          "performance_label": "underperform"
-        },
-        {
-          "shortcode": "DgzADHcmCpi",
-          "url": "https://www.instagram.com/p/DgzADHcmCpi/",
-          "type": "carousel",
-          "likes": 579,
-          "comments": 7,
-          "published_at": "2026-12-11T05:41:00.000Z",
-          "caption_snippet": "A new fashion destination is here! TRANS FASHION is now officially open at Summarecon Mall...",
-          "interactions": 586,
-          "post_er": 0.1675,
+          "likes": 929,
+          "comments": 16,
+          "published_at": "2026-12-12T10:09:57.000Z",
+          "caption_snippet": "IT’S FINALLY HERE! KIBO is now officially open today at Summarecon Mall Bekasi! 🥳 Get rea...",
+          "interactions": 945,
+          "post_er": 0.2701,
           "performance_label": "viral"
         },
         {
           "shortcode": "Dg1HGxpk42Z",
           "url": "https://www.instagram.com/p/Dg1HGxpk42Z/",
           "type": "carousel",
-          "likes": 401,
-          "comments": 1,
+          "likes": 633,
+          "comments": 3,
           "published_at": "2026-12-12T01:21:09.000Z",
           "caption_snippet": "12.12 PROMO IS CALLING! 📣🛍️ Saatnya berburu berbagai promo menarik dan temukan the best...",
-          "interactions": 402,
-          "post_er": 0.1149,
+          "interactions": 636,
+          "post_er": 0.1818,
+          "performance_label": "normal"
+        },
+        {
+          "shortcode": "Dg1oEUxGJb2",
+          "url": "https://www.instagram.com/p/Dg1oEUxGJb2/",
+          "type": "carousel",
+          "likes": 24,
+          "comments": 0,
+          "published_at": "2026-12-12T06:09:10.000Z",
+          "caption_snippet": "BUY ONE GET ONE! More bags, more ways to explore. Get an extra bag for your next adventure...",
+          "interactions": 24,
+          "post_er": 0.0069,
+          "performance_label": "underperform"
+        },
+        {
+          "shortcode": "Dg0AtrHEcrx",
+          "url": "https://www.instagram.com/p/Dg0AtrHEcrx/",
+          "type": "carousel",
+          "likes": 883,
+          "comments": 36,
+          "published_at": "2026-12-11T15:06:03.000Z",
+          "caption_snippet": "BEKASI, WE’RE BRINGING KIBO CLOSER TO YOU! 🤩🎉 Tomorrow, a new sweet experience awaits at...",
+          "interactions": 919,
+          "post_er": 0.2627,
+          "performance_label": "viral"
+        },
+        {
+          "shortcode": "Dg4E7EUmMCH",
+          "url": "https://www.instagram.com/p/Dg4E7EUmMCH/",
+          "type": "carousel",
+          "likes": 0,
+          "comments": 0,
+          "published_at": "2026-12-13T04:59:48.000Z",
+          "caption_snippet": "THE HOLIDAY SEASON IS HERE AT TOUS LES JOURS! 🎄✨ Make this December extra sweet with a mo...",
+          "interactions": 0,
+          "post_er": 0,
+          "performance_label": "underperform"
+        },
+        {
+          "shortcode": "Dg343oSGMgf",
+          "url": "https://www.instagram.com/p/Dg343oSGMgf/",
+          "type": "carousel",
+          "likes": 353,
+          "comments": 11,
+          "published_at": "2026-12-13T03:14:28.000Z",
+          "caption_snippet": "‼️SAVE & SHARE‼️ Get ready to experience the magic of the holiday season at NOËL ÉTOILE –...",
+          "interactions": 364,
+          "post_er": 0.1041,
+          "performance_label": "normal"
+        },
+        {
+          "shortcode": "Dg1xTjzGDon",
+          "url": "https://www.instagram.com/p/Dg1xTjzGDon/",
+          "type": "carousel",
+          "likes": 140,
+          "comments": 3,
+          "published_at": "2026-12-12T07:29:54.000Z",
+          "caption_snippet": "A new weekend awaits! ❄️ Intip keseruan holiday season di #WeekendBarengSummarecon 👇🏻 📌...",
+          "interactions": 143,
+          "post_er": 0.0409,
           "performance_label": "normal"
         },
         {
           "shortcode": "DgzwCYpGNaA",
           "url": "https://www.instagram.com/p/DgzwCYpGNaA/",
           "type": "carousel",
-          "likes": 264,
-          "comments": 335,
+          "likes": 293,
+          "comments": 423,
           "published_at": "2026-12-11T12:40:20.000Z",
           "caption_snippet": "‼️SPECIAL GIVEAWAY‼️ ENDING THE YEAR WITH A LITTLE SURPRISE! 🎁✨ Let's join our #SMBSPECIA...",
-          "interactions": 599,
-          "post_er": 0.1712,
+          "interactions": 716,
+          "post_er": 0.2047,
           "performance_label": "viral"
-        },
-        {
-          "shortcode": "DgzqPK1GGu7",
-          "url": "https://www.instagram.com/p/DgzqPK1GGu7/",
-          "type": "carousel",
-          "likes": 619,
-          "comments": 5,
-          "published_at": "2026-12-11T11:49:39.000Z",
-          "caption_snippet": "IT’S FINALLY HERE! JINGLE BITES STARTS TODAY! 🍔🎄✨ Make your year end holiday even more d...",
-          "interactions": 624,
-          "post_er": 0.1784,
-          "performance_label": "viral"
-        },
-        {
-          "shortcode": "DgzTcjuGATB",
-          "url": "https://www.instagram.com/p/DgzTcjuGATB/",
-          "type": "carousel",
-          "likes": 358,
-          "comments": 6,
-          "published_at": "2026-12-11T08:30:30.000Z",
-          "caption_snippet": "✨THE LATEST POP MART COLLECTIONS ARE NOW HERE AT SMB! 🥳🎉 Discover the latest collections...",
-          "interactions": 364,
-          "post_er": 0.1041,
-          "performance_label": "normal"
-        },
-        {
-          "shortcode": "Dg0AtrHEcrx",
-          "url": "https://www.instagram.com/p/Dg0AtrHEcrx/",
-          "type": "carousel",
-          "likes": 565,
-          "comments": 27,
-          "published_at": "2026-12-11T15:06:03.000Z",
-          "caption_snippet": "BEKASI, WE’RE BRINGING KIBO CLOSER TO YOU! 🤩🎉 Tomorrow, a new sweet experience awaits at...",
-          "interactions": 592,
-          "post_er": 0.1692,
-          "performance_label": "viral"
-        },
-        {
-          "shortcode": "DgzJOoxGC2P",
-          "url": "https://www.instagram.com/p/DgzJOoxGC2P/",
-          "type": "carousel",
-          "likes": 205,
-          "comments": 1,
-          "published_at": "2026-12-11T07:01:13.000Z",
-          "caption_snippet": "A NEW BAG DESTINATION IS HERE! 👜✨ Ready to elevate your everyday style? ONEDA is now offi...",
-          "interactions": 206,
-          "post_er": 0.0589,
-          "performance_label": "normal"
-        },
-        {
-          "shortcode": "Dgzao1xBA-w",
-          "url": "https://www.instagram.com/p/Dgzao1xBA-w/",
-          "type": "reels",
-          "likes": 378,
-          "comments": 10,
-          "published_at": "2026-12-11T09:36:44.000Z",
-          "caption_snippet": "FINALLY, THE WAIT IS OVER, BEKASI! 🔥🥩😍 One of the most anticipated dining destinations...",
-          "interactions": 388,
-          "post_er": 0.1109,
-          "performance_label": "normal"
         },
         {
           "shortcode": "Dg1UXv8B_1-",
           "url": "https://www.instagram.com/p/Dg1UXv8B_1-/",
           "type": "reels",
-          "likes": 57,
-          "comments": 0,
+          "likes": 161,
+          "comments": 2,
           "published_at": "2026-12-12T03:17:49.000Z",
           "caption_snippet": "‼️ SAVE & SHARE🎅🏻✨🎄 MORE CHRISTMAS MAGIC, MORE JOYFUL MOMENTS! ❤️ Make your Christmas c...",
-          "interactions": 57,
-          "post_er": 0.0163,
-          "performance_label": "underperform"
+          "interactions": 163,
+          "post_er": 0.0466,
+          "performance_label": "normal"
         },
         {
           "shortcode": "Dg1ZTy0ynfV",
           "url": "https://www.instagram.com/p/Dg1ZTy0ynfV/",
           "type": "reels",
-          "likes": 313,
-          "comments": 8,
+          "likes": 1848,
+          "comments": 42,
           "published_at": "2026-12-12T04:02:04.000Z",
           "caption_snippet": "Warga Bekasi Heboh Disini‼️ Kaya biasanya yahh @summareconmal.bekasi menggebyarkannn Bekas...",
-          "interactions": 321,
-          "post_er": 0.0918,
+          "interactions": 1890,
+          "post_er": 0.5403,
+          "performance_label": "viral"
+        },
+        {
+          "shortcode": "Dg1ro6jzFNW",
+          "url": "https://www.instagram.com/p/Dg1ro6jzFNW/",
+          "type": "reels",
+          "likes": 338,
+          "comments": 18,
+          "published_at": "2026-12-12T06:43:54.000Z",
+          "caption_snippet": "Jajan kalap di Summarecon Mall Bekasi 2 karena ada event Jingle Bites By Pergikuliner Tena...",
+          "interactions": 356,
+          "post_er": 0.1018,
           "performance_label": "normal"
+        },
+        {
+          "shortcode": "Dg35yZpSkLt",
+          "url": "https://www.instagram.com/p/Dg35yZpSkLt/",
+          "type": "reels",
+          "likes": 66,
+          "comments": 9,
+          "published_at": "2026-12-13T03:25:10.000Z",
+          "caption_snippet": "Dr Doom Udah Sampe ke Bekasi‼️ Hayooo kalo kesini kalian mau borong atribut yg mananya nih...",
+          "interactions": 75,
+          "post_er": 0.0214,
+          "performance_label": "underperform"
         }
       ],
-      "average_likes": 324.92,
-      "average_comments": 33.33,
-      "average_post_er": 0.1024,
+      "average_likes": 472.33,
+      "average_comments": 46.92,
+      "average_post_er": 0.1484,
       "dominant_type": "carousel",
       "top_hashtags": [
         "#yourmallyourhome",
@@ -17775,22 +17832,21 @@
         "#smbrumahke2ku"
       ],
       "campaign_terms": [
-        "belanja",
-        "reward",
-        "limited",
-        "weekend deals",
-        "shopping guide",
-        "sale",
-        "officially open",
-        "is here",
         "promo",
-        "promo menarik",
-        "giveaway",
+        "buy 1 get 1",
         "free",
-        "voucher",
+        "opening",
+        "officially open",
+        "promo menarik",
+        "special offer",
         "cashback",
         "grand opening",
-        "opening",
+        "reward",
+        "is here",
+        "belanja",
+        "workshop",
+        "festival",
+        "giveaway",
         "event"
       ],
       "viral_posts": 4,
@@ -17799,166 +17855,167 @@
     "pakuwonmallbekasi": {
       "posts": [
         {
-          "shortcode": "Dg1SdMbEyAj",
-          "url": "https://www.instagram.com/p/Dg1SdMbEyAj/",
-          "type": "carousel",
-          "likes": 13,
-          "comments": 0,
-          "published_at": "2026-12-12T03:00:03.000Z",
-          "caption_snippet": "weekend full of little moments and good memories!📸✨ From exciting activities to quality t...",
-          "interactions": 13,
-          "post_er": 0.0173,
-          "performance_label": "normal"
-        },
-        {
           "shortcode": "Dgy1_jtRyaS",
           "url": "https://www.instagram.com/p/Dgy1_jtRyaS/",
           "type": "image",
-          "likes": 26,
+          "likes": 32,
           "comments": 0,
           "published_at": "2026-12-11T04:13:51.000Z",
           "caption_snippet": "❄️ LET’S HAVE A WINTER ADVENTURE WITH PORORO! ⛸️💙 Get ready for a fun-filled winter adven...",
-          "interactions": 26,
-          "post_er": 0.0345,
+          "interactions": 32,
+          "post_er": 0.0425,
           "performance_label": "normal"
         },
         {
           "shortcode": "DgyrTL5EWIx",
           "url": "https://www.instagram.com/p/DgyrTL5EWIx/",
           "type": "carousel",
-          "likes": 29,
+          "likes": 30,
           "comments": 1,
           "published_at": "2026-12-11T02:39:42.000Z",
           "caption_snippet": "Waktunya me-time bareng ZAP! ✨ Yuk, datang ke ZAP Clinic Pakuwon Mall Bekasi dan dapatkan...",
-          "interactions": 30,
-          "post_er": 0.0398,
-          "performance_label": "normal"
-        },
-        {
-          "shortcode": "DgxBy--kTt_",
-          "url": "https://www.instagram.com/p/DgxBy--kTt_/",
-          "type": "carousel",
-          "likes": 38,
-          "comments": 1,
-          "published_at": "2026-12-10T11:17:48.000Z",
-          "caption_snippet": "Are you ready for the next Monday? Saatnya bikin hari Senin jadi lebih menyenangkan! 💛✨ A...",
-          "interactions": 39,
-          "post_er": 0.0518,
+          "interactions": 31,
+          "post_er": 0.0412,
           "performance_label": "normal"
         },
         {
           "shortcode": "Dgy2F-8RQzT",
           "url": "https://www.instagram.com/p/Dgy2F-8RQzT/",
           "type": "image",
-          "likes": 96,
-          "comments": 12,
+          "likes": 114,
+          "comments": 15,
           "published_at": "2026-12-11T04:14:31.000Z",
           "caption_snippet": "❄️ LET’S HAVE A WINTER ADVENTURE WITH PORORO! ⛸️💙 Get ready for a fun-filled winter adven...",
-          "interactions": 108,
-          "post_er": 0.1434,
+          "interactions": 129,
+          "post_er": 0.1713,
           "performance_label": "viral"
         },
         {
-          "shortcode": "Dgwr1cIET-U",
-          "url": "https://www.instagram.com/p/Dgwr1cIET-U/",
+          "shortcode": "Dg1SdMbEyAj",
+          "url": "https://www.instagram.com/p/Dg1SdMbEyAj/",
           "type": "carousel",
-          "likes": 8,
+          "likes": 32,
           "comments": 0,
-          "published_at": "2026-12-10T08:05:41.000Z",
-          "caption_snippet": "The wait is over! Our End of Season Sale is here. Enjoy up to 50% off on selected items. F...",
-          "interactions": 8,
-          "post_er": 0.0106,
+          "published_at": "2026-12-12T03:00:03.000Z",
+          "caption_snippet": "weekend full of little moments and good memories!📸✨ From exciting activities to quality t...",
+          "interactions": 32,
+          "post_er": 0.0425,
+          "performance_label": "normal"
+        },
+        {
+          "shortcode": "Dg12SPOEZM_",
+          "url": "https://www.instagram.com/p/Dg12SPOEZM_/",
+          "type": "carousel",
+          "likes": 21,
+          "comments": 0,
+          "published_at": "2026-12-12T08:13:24.000Z",
+          "caption_snippet": "Siluet klasik, Hadir Lagi Untukmu! Vans Skate Classic Slip-On dirancang ulang untuk memenu...",
+          "interactions": 21,
+          "post_er": 0.0279,
           "performance_label": "underperform"
+        },
+        {
+          "shortcode": "Dg2bkrBzIK8",
+          "url": "https://www.instagram.com/p/Dg2bkrBzIK8/",
+          "type": "reels",
+          "likes": 294,
+          "comments": 3,
+          "published_at": "2026-12-12T13:40:48.000Z",
+          "caption_snippet": "PORORO hadir di PAKUWON MALL BEKASI🥳😍✨ Rayakan keajaiban Christmas bersama Pororo and fr...",
+          "interactions": 297,
+          "post_er": 0.3943,
+          "performance_label": "viral"
+        },
+        {
+          "shortcode": "Dg1k39dxMGT",
+          "url": "https://www.instagram.com/p/Dg1k39dxMGT/",
+          "type": "reels",
+          "likes": 231,
+          "comments": 8,
+          "published_at": "2026-12-12T05:43:42.000Z",
+          "caption_snippet": "PORORO IS COMING TO PAKUWON MALL BEKASI🥳😍✨ Here the magical Christmas celebration with P...",
+          "interactions": 239,
+          "post_er": 0.3173,
+          "performance_label": "viral"
+        },
+        {
+          "shortcode": "Dg2XAAStnn6",
+          "url": "https://www.instagram.com/p/Dg2XAAStnn6/",
+          "type": "reels",
+          "likes": 120,
+          "comments": 0,
+          "published_at": "2026-12-12T13:00:38.000Z",
+          "caption_snippet": "LET’S GO ICE SKATING!⛸️❄️ Yuk, cobain serunya ice skating di Pororo Winterland, Pakuwon Ma...",
+          "interactions": 120,
+          "post_er": 0.1593,
+          "performance_label": "viral"
         },
         {
           "shortcode": "DgzeaEOkQcV",
           "url": "https://www.instagram.com/p/DgzeaEOkQcV/",
           "type": "carousel",
-          "likes": 25,
+          "likes": 34,
           "comments": 0,
           "published_at": "2026-12-11T10:06:17.000Z",
           "caption_snippet": "🎬 NOW PLAYING AT PAKUWON MALL BEKASI! 🍿 It’s movie time! Catch the latest movies and enj...",
-          "interactions": 25,
-          "post_er": 0.0332,
+          "interactions": 34,
+          "post_er": 0.0451,
           "performance_label": "normal"
         },
         {
-          "shortcode": "DgwI4uaETFf",
-          "url": "https://www.instagram.com/p/DgwI4uaETFf/",
-          "type": "carousel",
-          "likes": 51,
-          "comments": 0,
-          "published_at": "2026-12-10T03:00:30.000Z",
-          "caption_snippet": "More bags, more reasons to shop!🎀✨ Your next bag shopping just got better! Enjoy BUY 1 GE...",
-          "interactions": 51,
-          "post_er": 0.0677,
-          "performance_label": "viral"
-        },
-        {
-          "shortcode": "DguQ52wNXUn",
-          "url": "https://www.instagram.com/p/DguQ52wNXUn/",
+          "shortcode": "Dg1SNQFIVHx",
+          "url": "https://www.instagram.com/p/Dg1SNQFIVHx/",
           "type": "reels",
-          "likes": 75,
-          "comments": 0,
-          "published_at": "2026-12-09T09:34:11.000Z",
-          "caption_snippet": "Now there’s something new at Kenangan! 🧸☕💗 Kenangan Plushie hadir di Pakuwon Mall Bekasi...",
-          "interactions": 75,
-          "post_er": 0.0996,
-          "performance_label": "viral"
+          "likes": 66,
+          "comments": 8,
+          "published_at": "2026-12-12T02:59:10.000Z",
+          "caption_snippet": "A new RamenYA! CafeYA destination is on the way! 😆🩵 Bekasi, are you ready? 👀✨ #CafeYA",
+          "interactions": 74,
+          "post_er": 0.0982,
+          "performance_label": "normal"
         },
         {
-          "shortcode": "DguVSTeDj2U",
-          "url": "https://www.instagram.com/p/DguVSTeDj2U/",
-          "type": "carousel",
-          "likes": 4,
-          "comments": 0,
-          "published_at": "2026-12-09T10:10:01.000Z",
-          "caption_snippet": "A new perspective on a familiar silhouette. The Tyson Duffel Bag returns in a new size, wi...",
-          "interactions": 4,
-          "post_er": 0.0053,
-          "performance_label": "underperform"
-        },
-        {
-          "shortcode": "DgwWo8khW0h",
-          "url": "https://www.instagram.com/p/DgwWo8khW0h/",
+          "shortcode": "Dg3xf61yKIC",
+          "url": "https://www.instagram.com/p/Dg3xf61yKIC/",
           "type": "reels",
           "likes": -1,
-          "comments": 0,
-          "published_at": "2026-12-10T05:00:05.000Z",
-          "caption_snippet": "Hampers Natal favorite kamu ada di PMB nih, mulai dari package cookies, personal care, and...",
-          "interactions": -1,
-          "post_er": -0.0013,
+          "comments": 2,
+          "published_at": "2026-12-13T02:11:41.000Z",
+          "caption_snippet": "Warga Bekasi, sekarang bisa main salju dan ice skating di dalam mall, lho! Yuk, ajak kelua...",
+          "interactions": 1,
+          "post_er": 0.0013,
           "performance_label": "underperform"
         },
         {
-          "shortcode": "DgxOtmUxing",
-          "url": "https://www.instagram.com/p/DgxOtmUxing/",
-          "type": "reels",
-          "likes": 525,
-          "comments": 11,
-          "published_at": "2026-12-10T13:11:42.000Z",
-          "caption_snippet": "⛸️❄️ PMBestie! ARE YOU READY?! 🧊✨ Something exciting is coming to PAKUWON MALL BEKASI! 🎉...",
-          "interactions": 536,
-          "post_er": 0.7115,
-          "performance_label": "viral"
+          "shortcode": "Dg4DRCGke-Z",
+          "url": "https://www.instagram.com/p/Dg4DRCGke-Z/",
+          "type": "carousel",
+          "likes": 2,
+          "comments": 0,
+          "published_at": "2026-12-13T04:45:19.000Z",
+          "caption_snippet": "Waktunya manjakan diri dengan penawaran spesial dari Bath & Body Works! 💖✨ Mulai dari bod...",
+          "interactions": 2,
+          "post_er": 0.0027,
+          "performance_label": "underperform"
         }
       ],
-      "average_likes": 74.08,
-      "average_comments": 2.08,
-      "average_post_er": 0.1011,
+      "average_likes": 81.25,
+      "average_comments": 3.08,
+      "average_post_er": 0.112,
       "dominant_type": "carousel",
       "top_hashtags": [
         "#pakuwonmallbekasi",
-        "#lg",
-        "#zapclinic"
+        "#iceskating",
+        "#lg"
       ],
       "campaign_terms": [
         "special offer",
         "promo",
-        "sale",
-        "is here",
+        "exhibition",
+        "belanja",
         "buy 1 get 1",
-        "natal"
+        "free",
+        "promo menarik"
       ],
       "viral_posts": 4,
       "underperform_posts": 3
@@ -17966,10 +18023,10 @@
   },
   "presentation_report": {
     "meta": {
-      "generatedAt": "2026-12-12T05:02:25.905Z",
-      "generatedAtWib": "2026-12-12T12:02:25+07:00",
+      "generatedAt": "2026-12-13T05:02:51.001Z",
+      "generatedAtWib": "2026-12-13T12:02:51+07:00",
       "accountCount": 5,
-      "historyDays": 289,
+      "historyDays": 290,
       "source": [
         "SocialBlade",
         "Apify",
@@ -17980,8 +18037,8 @@
     "cover": {
       "title": "Instagram Competitor Performance Report",
       "subtitle": "Laporan ringkas performa kompetitor Instagram",
-      "periodLabel": "Update: 12 Des 2026",
-      "scopeLabel": "5 akun dipantau · 289 hari histori",
+      "periodLabel": "Update: 13 Des 2026",
+      "scopeLabel": "5 akun dipantau · 290 hari histori",
       "brand": {
         "name": "Metropolitan Mall Bekasi",
         "theme": {
@@ -18003,13 +18060,13 @@
           "key": "top_engagement",
           "label": "Top Engagement",
           "account": "grandmetropolitan",
-          "value": "0.1%"
+          "value": "0.17%"
         },
         {
           "key": "fastest_growth",
           "label": "Fastest Growth",
           "account": "grandmetropolitan",
-          "value": "+0.60%"
+          "value": "+0.65%"
         },
         {
           "key": "top_content_format",
@@ -18032,41 +18089,41 @@
         {
           "key": "best_avg_post_er",
           "label": "Avg Post ER Tertinggi",
-          "account": "summareconmal.bekasi",
-          "value": "0.1%"
+          "account": "grandmetropolitan",
+          "value": "0.17%"
         }
       ],
       "bullets": [
         "@summareconmal.bekasi masih memimpin dari sisi ukuran audiens dan menjadi patokan awareness di periode ini.",
-        "@summareconmal.bekasi unggul dari sisi kualitas interaksi dan efisiensi konten.",
+        "Meski skalanya tidak terbesar, @grandmetropolitan mencatat kualitas interaksi terbaik di periode ini.",
         "Tema promo paling sering muncul, dengan format Carousel terlihat paling konsisten dipakai."
       ]
     },
     "competitiveOverview": [
       {
         "account": "metmalbekasi",
-        "followers": 107906,
-        "followersLabel": "107.9K",
-        "growth": -0.03,
-        "growthLabel": "-0.03%",
-        "engagementRate": 0.08,
-        "engagementRateLabel": "0.08%",
-        "avgPostEr": 0.0823,
-        "avgPostErLabel": "0.08%",
+        "followers": 107995,
+        "followersLabel": "108K",
+        "growth": 0.04,
+        "growthLabel": "+0.04%",
+        "engagementRate": 0.12,
+        "engagementRateLabel": "0.12%",
+        "avgPostEr": 0.1187,
+        "avgPostErLabel": "0.12%",
         "dominantType": "carousel",
         "viralPosts": 4,
         "positioningTag": "Watchlist"
       },
       {
         "account": "grandmetropolitan",
-        "followers": 104396,
-        "followersLabel": "104.4K",
-        "growth": 0.6,
-        "growthLabel": "+0.60%",
-        "engagementRate": 0.1,
-        "engagementRateLabel": "0.1%",
-        "avgPostEr": 0.0972,
-        "avgPostErLabel": "0.1%",
+        "followers": 104500,
+        "followersLabel": "104.5K",
+        "growth": 0.65,
+        "growthLabel": "+0.65%",
+        "engagementRate": 0.17,
+        "engagementRateLabel": "0.17%",
+        "avgPostEr": 0.1748,
+        "avgPostErLabel": "0.17%",
         "dominantType": "carousel",
         "viralPosts": 4,
         "positioningTag": "Challenger"
@@ -18075,11 +18132,11 @@
         "account": "metmalcileungsi",
         "followers": 84604,
         "followersLabel": "84.6K",
-        "growth": 0.29,
-        "growthLabel": "+0.29%",
+        "growth": 0.22,
+        "growthLabel": "+0.22%",
         "engagementRate": 0.03,
         "engagementRateLabel": "0.03%",
-        "avgPostEr": 0.0307,
+        "avgPostEr": 0.033,
         "avgPostErLabel": "0.03%",
         "dominantType": "carousel",
         "viralPosts": 4,
@@ -18089,26 +18146,26 @@
         "account": "summareconmal.bekasi",
         "followers": 349826,
         "followersLabel": "349.8K",
-        "growth": 0.08,
-        "growthLabel": "+0.08%",
-        "engagementRate": 0.1,
-        "engagementRateLabel": "0.1%",
-        "avgPostEr": 0.1024,
-        "avgPostErLabel": "0.1%",
+        "growth": 0.05,
+        "growthLabel": "+0.05%",
+        "engagementRate": 0.15,
+        "engagementRateLabel": "0.15%",
+        "avgPostEr": 0.1484,
+        "avgPostErLabel": "0.15%",
         "dominantType": "carousel",
         "viralPosts": 4,
         "positioningTag": "Leader"
       },
       {
         "account": "pakuwonmallbekasi",
-        "followers": 75339,
+        "followers": 75327,
         "followersLabel": "75.3K",
-        "growth": 0.36,
-        "growthLabel": "+0.36%",
-        "engagementRate": 0.1,
-        "engagementRateLabel": "0.1%",
-        "avgPostEr": 0.1011,
-        "avgPostErLabel": "0.1%",
+        "growth": 0.33,
+        "growthLabel": "+0.33%",
+        "engagementRate": 0.11,
+        "engagementRateLabel": "0.11%",
+        "avgPostEr": 0.112,
+        "avgPostErLabel": "0.11%",
         "dominantType": "carousel",
         "viralPosts": 4,
         "positioningTag": "Stable Player"
@@ -18123,13 +18180,13 @@
         },
         {
           "account": "metmalbekasi",
-          "value": 107906,
-          "label": "107.9K"
+          "value": 107995,
+          "label": "108K"
         },
         {
           "account": "grandmetropolitan",
-          "value": 104396,
-          "label": "104.4K"
+          "value": 104500,
+          "label": "104.5K"
         },
         {
           "account": "metmalcileungsi",
@@ -18138,35 +18195,35 @@
         },
         {
           "account": "pakuwonmallbekasi",
-          "value": 75339,
+          "value": 75327,
           "label": "75.3K"
         }
       ],
       "growthRanking": [
         {
           "account": "grandmetropolitan",
-          "value": 0.6,
-          "label": "+0.60%"
+          "value": 0.65,
+          "label": "+0.65%"
         },
         {
           "account": "pakuwonmallbekasi",
-          "value": 0.36,
-          "label": "+0.36%"
+          "value": 0.33,
+          "label": "+0.33%"
         },
         {
           "account": "metmalcileungsi",
-          "value": 0.29,
-          "label": "+0.29%"
+          "value": 0.22,
+          "label": "+0.22%"
         },
         {
           "account": "summareconmal.bekasi",
-          "value": 0.08,
-          "label": "+0.08%"
+          "value": 0.05,
+          "label": "+0.05%"
         },
         {
           "account": "metmalbekasi",
-          "value": -0.03,
-          "label": "-0.03%"
+          "value": 0.04,
+          "label": "+0.04%"
         }
       ],
       "roles": [
@@ -18199,28 +18256,28 @@
       "overviewRows": [
         {
           "account": "metmalbekasi",
-          "followers": 107906,
-          "followersLabel": "107.9K",
-          "growth": -0.03,
-          "growthLabel": "-0.03%",
-          "engagementRate": 0.08,
-          "engagementRateLabel": "0.08%",
-          "avgPostEr": 0.0823,
-          "avgPostErLabel": "0.08%",
+          "followers": 107995,
+          "followersLabel": "108K",
+          "growth": 0.04,
+          "growthLabel": "+0.04%",
+          "engagementRate": 0.12,
+          "engagementRateLabel": "0.12%",
+          "avgPostEr": 0.1187,
+          "avgPostErLabel": "0.12%",
           "dominantType": "carousel",
           "viralPosts": 4,
           "positioningTag": "Watchlist"
         },
         {
           "account": "grandmetropolitan",
-          "followers": 104396,
-          "followersLabel": "104.4K",
-          "growth": 0.6,
-          "growthLabel": "+0.60%",
-          "engagementRate": 0.1,
-          "engagementRateLabel": "0.1%",
-          "avgPostEr": 0.0972,
-          "avgPostErLabel": "0.1%",
+          "followers": 104500,
+          "followersLabel": "104.5K",
+          "growth": 0.65,
+          "growthLabel": "+0.65%",
+          "engagementRate": 0.17,
+          "engagementRateLabel": "0.17%",
+          "avgPostEr": 0.1748,
+          "avgPostErLabel": "0.17%",
           "dominantType": "carousel",
           "viralPosts": 4,
           "positioningTag": "Challenger"
@@ -18229,11 +18286,11 @@
           "account": "metmalcileungsi",
           "followers": 84604,
           "followersLabel": "84.6K",
-          "growth": 0.29,
-          "growthLabel": "+0.29%",
+          "growth": 0.22,
+          "growthLabel": "+0.22%",
           "engagementRate": 0.03,
           "engagementRateLabel": "0.03%",
-          "avgPostEr": 0.0307,
+          "avgPostEr": 0.033,
           "avgPostErLabel": "0.03%",
           "dominantType": "carousel",
           "viralPosts": 4,
@@ -18243,26 +18300,26 @@
           "account": "summareconmal.bekasi",
           "followers": 349826,
           "followersLabel": "349.8K",
-          "growth": 0.08,
-          "growthLabel": "+0.08%",
-          "engagementRate": 0.1,
-          "engagementRateLabel": "0.1%",
-          "avgPostEr": 0.1024,
-          "avgPostErLabel": "0.1%",
+          "growth": 0.05,
+          "growthLabel": "+0.05%",
+          "engagementRate": 0.15,
+          "engagementRateLabel": "0.15%",
+          "avgPostEr": 0.1484,
+          "avgPostErLabel": "0.15%",
           "dominantType": "carousel",
           "viralPosts": 4,
           "positioningTag": "Leader"
         },
         {
           "account": "pakuwonmallbekasi",
-          "followers": 75339,
+          "followers": 75327,
           "followersLabel": "75.3K",
-          "growth": 0.36,
-          "growthLabel": "+0.36%",
-          "engagementRate": 0.1,
-          "engagementRateLabel": "0.1%",
-          "avgPostEr": 0.1011,
-          "avgPostErLabel": "0.1%",
+          "growth": 0.33,
+          "growthLabel": "+0.33%",
+          "engagementRate": 0.11,
+          "engagementRateLabel": "0.11%",
+          "avgPostEr": 0.112,
+          "avgPostErLabel": "0.11%",
           "dominantType": "carousel",
           "viralPosts": 4,
           "positioningTag": "Stable Player"
@@ -18277,14 +18334,14 @@
         {
           "account": "metmalbekasi",
           "campaignTerms": [
-            "promo",
+            "event",
             "diskon",
-            "natal"
+            "cashback"
           ],
           "topHashtags": [
             "#metropolitanmallbekasi",
-            "#mallofbekasi",
-            "#metmalltalenthunt"
+            "#holidayglowmarket",
+            "#primakaryaindo"
           ],
           "dominantType": "carousel",
           "campaignIntensity": 6
@@ -18292,17 +18349,17 @@
         {
           "account": "grandmetropolitan",
           "campaignTerms": [
+            "promo",
             "sale",
-            "buy 1 get 1",
-            "special offer"
+            "buy 1 get 1"
           ],
           "topHashtags": [
             "#andrewshoes",
             "#christmassale",
-            "#bekasimetlandrunforfun"
+            "#grandmetropolitan"
           ],
           "dominantType": "carousel",
-          "campaignIntensity": 9
+          "campaignIntensity": 8
         },
         {
           "account": "metmalcileungsi",
@@ -18312,9 +18369,9 @@
             "belanja"
           ],
           "topHashtags": [
-            "#cileungsi",
             "#1212sale",
-            "#ecipromo"
+            "#cileungsi",
+            "#redfitness"
           ],
           "dominantType": "carousel",
           "campaignIntensity": 17
@@ -18322,9 +18379,9 @@
         {
           "account": "summareconmal.bekasi",
           "campaignTerms": [
-            "belanja",
-            "reward",
-            "limited"
+            "promo",
+            "buy 1 get 1",
+            "free"
           ],
           "topHashtags": [
             "#yourmallyourhome",
@@ -18332,22 +18389,22 @@
             "#smbrumahke2ku"
           ],
           "dominantType": "carousel",
-          "campaignIntensity": 17
+          "campaignIntensity": 16
         },
         {
           "account": "pakuwonmallbekasi",
           "campaignTerms": [
             "special offer",
             "promo",
-            "sale"
+            "exhibition"
           ],
           "topHashtags": [
             "#pakuwonmallbekasi",
-            "#lg",
-            "#zapclinic"
+            "#iceskating",
+            "#lg"
           ],
           "dominantType": "carousel",
-          "campaignIntensity": 6
+          "campaignIntensity": 7
         }
       ],
       "summary": [
@@ -18358,12 +18415,12 @@
     "contentSnapshot": [
       {
         "account": "metmalbekasi",
-        "averageLikes": 77.58,
-        "averageLikesLabel": "77.58",
-        "averageComments": 11.25,
-        "averageCommentsLabel": "11.25",
-        "averagePostEr": 0.0823,
-        "averagePostErLabel": "0.08%",
+        "averageLikes": 112.67,
+        "averageLikesLabel": "112.67",
+        "averageComments": 15.5,
+        "averageCommentsLabel": "15.5",
+        "averagePostEr": 0.1187,
+        "averagePostErLabel": "0.12%",
         "viralPosts": 4,
         "underperformPosts": 3,
         "dominantType": "carousel",
@@ -18371,12 +18428,12 @@
       },
       {
         "account": "grandmetropolitan",
-        "averageLikes": 95.25,
-        "averageLikesLabel": "95.25",
-        "averageComments": 6.17,
-        "averageCommentsLabel": "6.17",
-        "averagePostEr": 0.0972,
-        "averagePostErLabel": "0.1%",
+        "averageLikes": 167.17,
+        "averageLikesLabel": "167.17",
+        "averageComments": 15.5,
+        "averageCommentsLabel": "15.5",
+        "averagePostEr": 0.1748,
+        "averagePostErLabel": "0.17%",
         "viralPosts": 4,
         "underperformPosts": 3,
         "dominantType": "carousel",
@@ -18384,11 +18441,11 @@
       },
       {
         "account": "metmalcileungsi",
-        "averageLikes": 25.08,
-        "averageLikesLabel": "25.08",
+        "averageLikes": 27,
+        "averageLikesLabel": "27",
         "averageComments": 0.92,
         "averageCommentsLabel": "0.92",
-        "averagePostEr": 0.0307,
+        "averagePostEr": 0.033,
         "averagePostErLabel": "0.03%",
         "viralPosts": 4,
         "underperformPosts": 3,
@@ -18397,12 +18454,12 @@
       },
       {
         "account": "summareconmal.bekasi",
-        "averageLikes": 324.92,
-        "averageLikesLabel": "324.92",
-        "averageComments": 33.33,
-        "averageCommentsLabel": "33.33",
-        "averagePostEr": 0.1024,
-        "averagePostErLabel": "0.1%",
+        "averageLikes": 472.33,
+        "averageLikesLabel": "472.33",
+        "averageComments": 46.92,
+        "averageCommentsLabel": "46.92",
+        "averagePostEr": 0.1484,
+        "averagePostErLabel": "0.15%",
         "viralPosts": 4,
         "underperformPosts": 3,
         "dominantType": "carousel",
@@ -18410,12 +18467,12 @@
       },
       {
         "account": "pakuwonmallbekasi",
-        "averageLikes": 74.08,
-        "averageLikesLabel": "74.08",
-        "averageComments": 2.08,
-        "averageCommentsLabel": "2.08",
-        "averagePostEr": 0.1011,
-        "averagePostErLabel": "0.1%",
+        "averageLikes": 81.25,
+        "averageLikesLabel": "81.25",
+        "averageComments": 3.08,
+        "averageCommentsLabel": "3.08",
+        "averagePostEr": 0.112,
+        "averagePostErLabel": "0.11%",
         "viralPosts": 4,
         "underperformPosts": 3,
         "dominantType": "carousel",
@@ -18425,130 +18482,128 @@
     "viralHighlights": [
       {
         "rank": 1,
-        "account": "pakuwonmallbekasi",
-        "captionSnippet": "⛸️❄️ PMBestie! ARE YOU READY?! 🧊✨ Something exciting is coming to PAKUWON MALL BEKASI! 🎉...",
-        "type": "reels",
-        "likes": 525,
-        "comments": 11,
-        "postEr": 0.7115,
-        "postErLabel": "0.71%",
-        "publishedAt": "2026-12-10T13:11:42.000Z",
-        "publishedAtLabel": "10 Des 2026",
-        "performanceLabel": "viral",
-        "campaignTerms": [
-          "special offer",
-          "promo",
-          "sale",
-          "is here",
-          "buy 1 get 1",
-          "natal"
-        ],
-        "url": "https://www.instagram.com/p/DgxOtmUxing/"
-      },
-      {
-        "rank": 2,
         "account": "grandmetropolitan",
         "captionSnippet": "WARGA BEKASI & SEKITAR, UDAH SIAP SERU-SERUAN BARENG?? Asoyyy Festival 2026 Vol. 1 hadir b...",
         "type": "carousel",
-        "likes": 644,
-        "comments": 8,
-        "postEr": 0.6245,
-        "postErLabel": "0.62%",
+        "likes": 773,
+        "comments": 12,
+        "postEr": 0.7512,
+        "postErLabel": "0.75%",
         "publishedAt": "2026-12-11T10:26:08.000Z",
         "publishedAtLabel": "11 Des 2026",
         "performanceLabel": "viral",
         "campaignTerms": [
+          "promo",
           "sale",
           "buy 1 get 1",
-          "special offer",
-          "event",
-          "promo",
           "late night sale",
+          "special offer",
           "free",
           "festival",
-          "flash sale"
+          "event"
         ],
         "url": "https://www.instagram.com/p/DgzgreKmW6B/"
       },
       {
-        "rank": 3,
-        "account": "grandmetropolitan",
-        "captionSnippet": "🏃‍♂️ READY, RUNNERS? IT’S RACE PACK COLLECTION TIME! 🔥 Persiapan menuju Bekasi Metland R...",
+        "rank": 2,
+        "account": "summareconmal.bekasi",
+        "captionSnippet": "Warga Bekasi Heboh Disini‼️ Kaya biasanya yahh @summareconmal.bekasi menggebyarkannn Bekas...",
         "type": "reels",
-        "likes": 290,
-        "comments": 31,
-        "postEr": 0.3075,
-        "postErLabel": "0.31%",
-        "publishedAt": "2026-12-11T11:30:29.000Z",
-        "publishedAtLabel": "11 Des 2026",
+        "likes": 1848,
+        "comments": 42,
+        "postEr": 0.5403,
+        "postErLabel": "0.54%",
+        "publishedAt": "2026-12-12T04:02:04.000Z",
+        "publishedAtLabel": "12 Des 2026",
         "performanceLabel": "viral",
         "campaignTerms": [
+          "promo",
+          "buy 1 get 1",
+          "free",
+          "opening",
+          "officially open",
+          "promo menarik",
+          "special offer",
+          "cashback",
+          "grand opening",
+          "reward",
+          "is here",
+          "belanja",
+          "workshop",
+          "festival",
+          "giveaway",
+          "event"
+        ],
+        "url": "https://www.instagram.com/p/Dg1ZTy0ynfV/"
+      },
+      {
+        "rank": 3,
+        "account": "grandmetropolitan",
+        "captionSnippet": "Sampe ketemu buat lari di Mall besok di Bekasi 😍 seru2an 7 km dari @metmalbekasi terus fi...",
+        "type": "reels",
+        "likes": 395,
+        "comments": 30,
+        "postEr": 0.4067,
+        "postErLabel": "0.41%",
+        "publishedAt": "2026-12-12T10:35:50.000Z",
+        "publishedAtLabel": "12 Des 2026",
+        "performanceLabel": "viral",
+        "campaignTerms": [
+          "promo",
           "sale",
           "buy 1 get 1",
-          "special offer",
-          "event",
-          "promo",
           "late night sale",
+          "special offer",
           "free",
           "festival",
-          "flash sale"
+          "event"
         ],
-        "url": "https://www.instagram.com/p/DgzlFHxvBQp/"
+        "url": "https://www.instagram.com/p/Dg2GGqUxqkC/"
       },
       {
         "rank": 4,
-        "account": "metmalbekasi",
-        "captionSnippet": "🏃‍♂️ READY, RUNNERS? IT’S RACE PACK COLLECTION TIME! 🔥 Persiapan menuju Bekasi Metland R...",
+        "account": "pakuwonmallbekasi",
+        "captionSnippet": "PORORO hadir di PAKUWON MALL BEKASI🥳😍✨ Rayakan keajaiban Christmas bersama Pororo and fr...",
         "type": "reels",
-        "likes": 290,
-        "comments": 31,
-        "postEr": 0.2975,
-        "postErLabel": "0.3%",
-        "publishedAt": "2026-12-11T11:30:29.000Z",
-        "publishedAtLabel": "11 Des 2026",
+        "likes": 294,
+        "comments": 3,
+        "postEr": 0.3943,
+        "postErLabel": "0.39%",
+        "publishedAt": "2026-12-12T13:40:48.000Z",
+        "publishedAtLabel": "12 Des 2026",
         "performanceLabel": "viral",
         "campaignTerms": [
+          "special offer",
           "promo",
-          "diskon",
-          "natal",
-          "event",
-          "anniversary",
-          "belanja"
+          "exhibition",
+          "belanja",
+          "buy 1 get 1",
+          "free",
+          "promo menarik"
         ],
-        "url": "https://www.instagram.com/p/DgzlFHxvBQp/"
+        "url": "https://www.instagram.com/p/Dg2bkrBzIK8/"
       },
       {
         "rank": 5,
-        "account": "summareconmal.bekasi",
-        "captionSnippet": "IT’S FINALLY HERE! JINGLE BITES STARTS TODAY! 🍔🎄✨ Make your year end holiday even more d...",
-        "type": "carousel",
-        "likes": 619,
-        "comments": 5,
-        "postEr": 0.1784,
-        "postErLabel": "0.18%",
-        "publishedAt": "2026-12-11T11:49:39.000Z",
-        "publishedAtLabel": "11 Des 2026",
+        "account": "metmalbekasi",
+        "captionSnippet": "Sampe ketemu buat lari di Mall besok di Bekasi 😍 seru2an 7 km dari @metmalbekasi terus fi...",
+        "type": "reels",
+        "likes": 395,
+        "comments": 30,
+        "postEr": 0.3935,
+        "postErLabel": "0.39%",
+        "publishedAt": "2026-12-12T10:35:50.000Z",
+        "publishedAtLabel": "12 Des 2026",
         "performanceLabel": "viral",
         "campaignTerms": [
-          "belanja",
-          "reward",
-          "limited",
-          "weekend deals",
-          "shopping guide",
-          "sale",
-          "officially open",
-          "is here",
-          "promo",
-          "promo menarik",
-          "giveaway",
-          "free",
-          "voucher",
+          "event",
+          "diskon",
           "cashback",
-          "grand opening",
-          "opening",
-          "event"
+          "belanja",
+          "natal",
+          "promo"
         ],
-        "url": "https://www.instagram.com/p/DgzqPK1GGu7/"
+        "url": "https://www.instagram.com/p/Dg2GGqUxqkC/"
       }
     ],
     "opportunities": {
@@ -18568,7 +18623,7 @@
       ],
       "opportunityAreas": [
         "Perbanyak format Carousel karena paling sering muncul pada konten dengan performa tinggi.",
-        "Gunakan @summareconmal.bekasi sebagai benchmark kualitas konten."
+        "Gunakan @grandmetropolitan sebagai benchmark kualitas konten."
       ]
     },
     "strategicTakeaways": [
@@ -18592,7 +18647,7 @@
     "recommendations": {
       "scale": [
         "Perbanyak format Carousel karena paling sering muncul pada konten yang kuat.",
-        "Jadikan @summareconmal.bekasi sebagai benchmark kualitas engagement."
+        "Jadikan @grandmetropolitan sebagai benchmark kualitas engagement."
       ],
       "improve": [
         "Prioritaskan evaluasi konten @metmalbekasi.",
@@ -18606,6 +18661,6 @@
   },
   "meta": {
     "brand_account": "metmalbekasi",
-    "history_days": 289
+    "history_days": 290
   }
 }
